@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tur | Web Design Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050811;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+nav {
+    height: 100px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #17233c;
+    background: rgba(5, 8, 17, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+/* TUR SIGNATURE LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    height: 75px;
+}
+
+.big-t {
+    font-family: 'Great Vibes', cursive;
+    font-size: 88px;
+    color: #3685ff;
+    line-height: 1;
+    filter: drop-shadow(0 0 12px #1675ff);
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 69px;
+    color: white;
+    margin-left: -19px;
+    margin-top: 15px;
+    line-height: 1;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #c4cce0;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3685ff;
+}
+
+.contact-nav {
+    border: 1px solid #3685ff;
+    padding: 13px 25px;
+    border-radius: 30px;
+    box-shadow: 0 0 18px #1675ff33;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 40%, #10244c 0%, #050811 65%);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: #1265ff;
+    filter: blur(170px);
+    opacity: 0.15;
+    animation: glow 5s infinite alternate;
+}
+
+@keyframes glow {
+    from { transform: translate(-120px, 0); }
+    to { transform: translate(120px, 30px); }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #367fff;
+    color: #65a0ff;
+    padding: 11px 22px;
+    border-radius: 30px;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: 800;
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #3685ff;
+}
+
+.hero p {
+    color: #aebbd2;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 18px 34px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    background: linear-gradient(110deg, #1766e9, #3994ff);
+    box-shadow: 0 0 30px #1675ff66;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 45px #1675ff99;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8998b2;
+    margin-bottom: 50px;
+}
+
+/* SERVICES */
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 35px;
+    background: linear-gradient(145deg, #101a2d, #080e19);
+    border: 1px solid #1c3152;
+    border-radius: 18px;
+    transition: 0.35s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #3685ff;
+    box-shadow: 0 10px 40px #1265ff22;
+}
+
+.card .icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #66a0ff;
+    margin-bottom: 14px;
+}
+
+.card p {
+    color: #9eacc2;
+    line-height: 1.8;
+}
+
+/* PORTFOLIO */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.project {
+    padding: 35px;
+    border-radius: 18px;
+    min-height: 210px;
+    background: linear-gradient(135deg, #10264c, #101522);
+    border: 1px solid #243b60;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: scale(1.025);
+    border-color: #3685ff;
+}
+
+.project small {
+    color: #64a0ff;
+    letter-spacing: 2px;
+}
+
+.project h3 {
+    margin: 20px 0 12px;
+}
+
+.project p {
+    color: #abb9d0;
+    line-height: 1.7;
+}
+
+/* ABOUT */
+
+.about {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.about p {
+    color: #aab8cf;
+    line-height: 2;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 40px 20px;
+    border-top: 1px solid #1b2940;
+    text-align: center;
+    color: #7889a5;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+    nav {
+        height: auto;
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <a href="#" class="logo">
+        <span class="big-t">T</span>
+        <span class="signature">ur</span>
+    </a>
+
+    <div class="nav-links">
+        <a href="#diensten">Diensten</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#over">Over mij</a>
+        <a href="#contact" class="contact-nav">Contact ↗</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">WEB DESIGN STUDIO</div>
+
+        <h1>
+            Websites die er<br>
+            <span>geweldig uitzien.</span>
+        </h1>
+
+        <p>
+            Welkom! Ik ben Tur en ik leer moderne,<br>
+            creatieve en professionele websites bouwen.
+        </p>
+
+        <a href="#portfolio" class="btn">
+            Bekijk mijn projecten →
+        </a>
+
+    </div>
+
+</div>
+
+<!-- SERVICES -->
+
+<section id="diensten">
+
+    <h2 class="section-title">Wat ik maak</h2>
+
+    <p class="subtitle">
+        Verschillende soorten webdesign.
+    </p>
+
+    <div class="services">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Bedrijfswebsites</h3>
+            <p>
+                Moderne websites voor bedrijven,
+                met een professioneel design.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🛒</div>
+            <h3>Webshops</h3>
+            <p>
+                Mooie ontwerpen voor online winkels
+                en productpagina's.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎨</div>
+            <h3>Creatief design</h3>
+            <p>
+                Unieke stijlen, animaties en
+                moderne layouts.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+    <h2 class="section-title">Mijn portfolio</h2>
+
+    <p class="subtitle">
+        Mijn oefenprojecten en ontwerpen.
+    </p>
+
+    <div class="projects">
+
+        <div class="project">
+            <small>PROJECT 01</small>
+            <h3>Business Website</h3>
+            <p>
+                Een modern concept voor een
+                professionele bedrijfswebsite.
+            </p>
+        </div>
+
+        <div class="project">
+            <small>PROJECT 02</small>
+            <h3>Online Store</h3>
+            <p>
+                Een concept voor een moderne
+                en stijlvolle online winkel.
+            </p>
+        </div>
+
+        <div class="project">
+            <small>PROJECT 03</small>
+            <h3>Creative Website</h3>
+            <p>
+                Een creatief ontwerp met
+                animaties en moderne effecten.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="over">
+
+    <div class="about">
+
+        <h2 class="section-title">Over mij</h2>
+
+        <p>
+            Hallo! Ik ben Turhan.
+            Ik ben geïnteresseerd in technologie,
+            programmeren en webdesign.
+            Ik leer stap voor stap hoe ik
+            moderne en mooie websites kan bouwen.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="section-title">Contact</h2>
+
+    <p class="subtitle">
+        Wil je meer weten over mijn projecten?
+    </p>
+
+    <div style="text-align:center">
+        <a href="mailto:contact@example.com" class="btn">
+            Stuur een e-mail ↗
+        </a>
+        <p style="color:#7889a5; margin-top:15px; font-size:12px">
+            Dit is een voorbeeldcontactadres.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Tur Web Design · Oefenportfolio
+</footer>
+
+</body>
+</html>
