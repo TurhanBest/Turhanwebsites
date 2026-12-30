@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEKER HOME | Bedden</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ededed;
+  color: #252525;
+}
+
+header {
+  background: #303030;
+  color: white;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: #aaa;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(135deg,#444,#999);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #eee;
+  font-size: 17px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: 0 10px 35px #00000012;
+}
+
+.product-image {
+  min-height: 370px;
+  background: #d6d6d6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 370px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 40px;
+}
+
+.badge {
+  display: inline-block;
+  background: #555;
+  color: white;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: #777;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.details {
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+  line-height: 2.4;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 25px 0;
+  color: #333;
+}
+
+.contact-button {
+  display: block;
+  background: #333;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.contact-button:hover {
+  background: #777;
+}
+
+footer {
+  background: #303030;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  line-height: 2;
+}
+
+footer a {
+  color: white;
+}
+
+@media(max-width:700px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .product {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .product-info {
+    padding: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SEKER <span>HOME</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#bed">Bedden</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welkom bij SEKER HOME</h1>
+  <p>Ontdek comfort en kwaliteit voor jouw slaapkamer.</p>
+</section>
+
+<div class="container" id="bed">
+  <div class="product">
+
+    <div class="product-image">
+      <!-- Vervang dit door een echte beddenfoto -->
+      <img src="bed.jpg" alt="SEKER HOME bed">
+    </div>
+
+    <div class="product-info">
+      <span class="badge">BED INFORMATIE</span>
+
+      <h2>Modern bed</h2>
+
+      <p class="description">
+        Ontdek dit stijlvolle bed van SEKER HOME.
+        Een mooie toevoeging aan jouw slaapkamer.
+      </p>
+
+      <div class="details">
+        <p><strong>Afmetingen:</strong> 160 × 200 cm</p>
+        <p><strong>Merk:</strong> SEKER HOME</p>
+        <p><strong>Categorie:</strong> Bedden</p>
+      </div>
+
+      <div class="price">
+        Prijs: € <span>[VUL PRIJS IN]</span>
+      </div>
+
+      <a class="contact-button" href="#contact">
+        MEER INFORMATIE
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<footer id="contact">
+  <h2>SEKER HOME</h2>
+  <p>Brugsesteenweg 87, Gent</p>
+  <p>Telefoon: [TELEFOONNUMMER]</p>
+  <p>Email: [E-MAILADRES]</p>
+  <p>© 2026 SEKER HOME. Alle rechten voorbehouden.</p>
+</footer>
+
+</body>
+</html>
